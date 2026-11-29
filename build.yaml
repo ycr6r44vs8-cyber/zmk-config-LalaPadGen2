@@ -1,9 +1,20 @@
 ---
+# 1台目の右手（Bluetoothの名前: LalapadGen2）
+# 2台目の右手（Bluetoothの名前: LalapadGen2-2）
+# 左手は1台目・2台目とも共通
 include:
   - board: seeeduino_xiao_ble
     shield: lalapadgen2_right rgbled_adapter
     snippet: studio-rpc-usb-uart
+    artifact-name: lalapad_1_right
+  - board: seeeduino_xiao_ble
+    shield: lalapadgen2_right rgbled_adapter
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_KEYBOARD_NAME=\"LalapadGen2-2\"
+    artifact-name: lalapad_2_right
   - board: seeeduino_xiao_ble
     shield: lalapadgen2_left rgbled_adapter
+    artifact-name: lalapad_left_common
   - board: seeeduino_xiao_ble
     shield: settings_reset
+    artifact-name: settings_reset
