@@ -340,7 +340,7 @@
 &kp LSHFT      &kp LEFT_GUI  &kp RIGHT_ALT  &mo 1          &kp RETURN    &kp SPACE  &kp BACKSPACE  &kp RETURN   &mo 3        &kp LANGUAGE_2           &kp LANGUAGE_1  &kp QUESTION
                &none         &kp RIGHT      &kp DOWN       &kp LEFT      &kp UP     &kp UP         &kp LEFT     &kp DOWN     &kp RIGHT                &none
 &mkp LCLK      &mkp RCLK     &mkp MCLK                                                                                       &mkp LCLK                &mkp RCLK       &mkp MCLK
-&mkp MB4       &mkp MB5      &kp LG(TAB)    &kp LG(D)      &kp LEFT_GUI                               &mkp MB4     &mkp MB5     &kp LG(TAB)              &kp LG(D)       &kp LEFT_GUI
+&mkp MB4       &mkp MB5      &kp LG(TAB)    &kp LG(D)      &kp LCTRL                               &mkp MB4     &mkp MB5     &kp LG(TAB)              &kp LG(D)       &kp LCTRL
             >;
         };
 
@@ -348,7 +348,7 @@
             display-name = "secondary_layer";
             bindings = <
 &kp EXCLAMATION       &kp AT_SIGN            &kp HASH          &kp DOLLAR         &kp PERCENT                                    &kp CARET         &kp AMPERSAND      &kp ASTERISK     &trans           &trans
-&kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp LS(LG(NUMBER_4))                                         &trans            &kp KP_NUMBER_4    &kp KP_NUMBER_5  &macro_paren     &macro_kagi
+&kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LG(MINUS)      &kp LG(EQUAL)       &kp LS(LG(NUMBER_4))                                         &trans            &kp KP_NUMBER_4    &kp KP_NUMBER_5  &macro_paren     &macro_kagi
 &kp COLON             &macro_nakaguro        &kp F8            &kp LANG2          &kp LC(LS(LG(NUMBER_4)))                           &trans            &kp KP_NUMBER_1    &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_ASTERISK
 &trans                &trans                 &trans            &trans             &trans                &trans  &kp DEL          &trans            &trans             &kp KP_NUMBER_0  &kp KP_DOT       &kp KP_DIVIDE
                       &trans                 &trans            &trans             &trans                &trans  &kp K_VOLUME_UP  &trans            &kp K_VOLUME_DOWN  &trans           &trans
