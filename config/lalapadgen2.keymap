@@ -230,6 +230,16 @@
             require-prior-idle-ms = <125>;
             bindings = <&macro_nakaguro>, <&kp>;
         };
+
+        sys_hold: sys_hold {
+            compatible = "zmk,behavior-hold-tap";
+            label = "SYS_HOLD";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <300>;
+            require-prior-idle-ms = <125>;
+            bindings = <&mo>, <&none>;
+        };
     };
 
     macros {
@@ -334,13 +344,13 @@
         DEFAULT_LAYER {
             display-name = "Default";
             bindings = <
-&kp Q          &kp W         &kp E          &kp R          &kp T                                   &td_q1 N1 Y  &td_w2 N2 U  &td_e3 NUMBER_3 I        &td_r4 N4 O     &td_t5 N5 P
-&kp A          &kp S         &kp D          &kp F          &kp G                                   &td_a6 N6 H  &td_s7 N7 J  &td_d8 N8 K              &td_f9 N9 L     &td_g0 N0 MINUS
-&td_z LSHFT Z  &td_x PLUS X  &td_c MINUS C  &td_v ASTRK V  &td_b FSLH B                            &kp N        &kp M        &td_comma_dot DOT COMMA  &kp PERIOD      &td_excl 0 EXCLAMATION
-&kp LSHFT      &kp LEFT_GUI  &kp RIGHT_ALT  &mo 1          &kp RETURN    &kp SPACE  &kp BACKSPACE  &kp RETURN   &mo 3        &kp LANGUAGE_2           &kp LANGUAGE_1  &kp QUESTION
-               &none         &kp RIGHT      &kp DOWN       &kp LEFT      &kp UP     &kp UP         &kp LEFT     &kp DOWN     &kp RIGHT                &none
-&mkp LCLK      &mkp RCLK     &mkp MCLK                                                                                       &mkp LCLK                &mkp RCLK       &mkp MCLK
-&mkp MB4       &mkp MB5      &kp LG(TAB)    &kp LG(D)      &kp LCTRL                               &mkp MB4     &mkp MB5     &kp LG(TAB)              &kp LG(D)       &kp LCTRL
+&kp Q          &kp W         &kp E          &kp R          &kp T                                   &td_q1 N1 Y  &td_w2 N2 U    &td_e3 NUMBER_3 I        &td_r4 N4 O     &td_t5 N5 P
+&kp A          &kp S         &kp D          &kp F          &kp G                                   &td_a6 N6 H  &td_s7 N7 J    &td_d8 N8 K              &td_f9 N9 L     &td_g0 N0 MINUS
+&td_z LSHFT Z  &td_x PLUS X  &td_c MINUS C  &td_v ASTRK V  &td_b FSLH B                            &kp N        &kp M          &td_comma_dot DOT COMMA  &kp PERIOD      &td_excl 0 EXCLAMATION
+&kp LSHFT      &kp LEFT_GUI  &kp RIGHT_ALT  &mo 1          &kp RETURN    &kp SPACE  &kp BACKSPACE  &kp RETURN   &sys_hold 3 0  &kp LANGUAGE_2           &kp LANGUAGE_1  &kp QUESTION
+               &none         &kp RIGHT      &kp DOWN       &kp LEFT      &kp UP     &kp UP         &kp LEFT     &kp DOWN       &kp RIGHT                &none
+&mkp LCLK      &mkp RCLK     &mkp MCLK                                                                                         &mkp LCLK                &mkp RCLK       &mkp MCLK
+&mkp MB4       &mkp MB5      &kp LG(TAB)    &kp LG(D)      &kp LCTRL                               &mkp MB4     &mkp MB5       &kp LG(TAB)              &kp LG(D)       &kp LCTRL
             >;
         };
 
